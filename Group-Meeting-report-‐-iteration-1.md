@@ -1,7 +1,3 @@
-**Practical Project - Iteration 1**
-
-# Group Meeting Report
-
 **Notice of Meeting and Agenda**
 ## Date 29/02/2024
 ##### Time 1:00 pm - 3.00 pm
