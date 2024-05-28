@@ -3,7 +3,7 @@
 # Group Meeting Report
 
 **Notice of Meeting and Agenda**
-##### Date 29/02/2024
+## Date 29/02/2024
 ##### Time 1:00 pm - 3.00 pm
 ##### Location PA105
 
@@ -44,7 +44,7 @@
 # **Other Information**
 #### **Resources:**
 Google, Facebook, Agile Assessment Page
-#### **Date of next meeting:**
+## **Date of next meeting:**
 12/03/2024.1:00 pm
 
 **Practical Project - Iteration 1**
@@ -52,7 +52,7 @@ Google, Facebook, Agile Assessment Page
 # Group Meeting Report
 
 **Notice of Meeting and Agenda**
-##### Date: 12/03/2024
+## Date: 12/03/2024
 ##### Time: 1.00 pm - 3.00 pm
 ##### Location: PA105
 
@@ -109,9 +109,9 @@ Action Items:
 ✔️ Upload Persona when complete in Agile folder in google drive. 
 
 # **Other Information**
-#### **Resources:**
+##### **Resources:**
 Microsoft word, google drive 
-#### **Date of next meeting:**
+##### **Date of next meeting:**
 ` `19/03/2024 1.00 pm
 
 **Practical Project - Iteration 1**
@@ -119,7 +119,7 @@ Microsoft word, google drive
 # Group Meeting Report
 
 **Notice of Meeting and Agenda**
-##### Date: 19/03/24
+### Date: 19/03/24
 ##### Time: 2.00-3.00PM
 ##### Location: PA 105
 
@@ -154,7 +154,7 @@ Microsoft word, google drive
 #
 # Group Meeting Report
 **Notice of Meeting and Agenda**
-##### Date:26/03/2024
+## Date:26/03/2024
 ##### Time: 2:46-3.46 PM
 ##### Location: PA105
 
@@ -184,8 +184,11 @@ Set up an online meeting on Zoom
 #### **Resources:**
 laptops,microsoft word,google drive  
 
-|<p></p><p>**Notice of Meeting and Agenda**</p>|<p><h3>**Date:** 09/04/2024</h3></p><p><h3>**Time:** 2:30PM - 3:00PM</h3></p><p><h3>**Location:** PA105</h3></p>|
-| :- | -: |
+**Notice of Meeting and Agenda**
+## Date: 09/04/2024
+##### Time: 2:30PM - 3:00PM
+##### Location: PA105
+
 
 |||||
 | :-: | :- | :- | :- |
