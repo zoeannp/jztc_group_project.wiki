@@ -24,7 +24,7 @@
 ## Group Progress Reports
 * [Iteration 1](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Progress%20Report%20-%20Iteration%201.docx)
 * [Iteration 2](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%202/Progress%20Report%20-%20Iteration%202.docx)
-*[Iteration 3](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/JZTC%20Progress%20Report%20-%20Iteration%203.docx)
+* [Iteration 3](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/JZTC%20Progress%20Report%20-%20Iteration%203.docx)
 
 
 
