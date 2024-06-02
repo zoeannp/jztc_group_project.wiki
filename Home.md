@@ -7,24 +7,22 @@
 * Cairo Bullen
 
 ## Table of Contents
-1. [Stakeholder Register](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/JZTC%20Design%20-%20Stakeholder%20Register.docx)
-2. [Persona 1](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Personas/Mary%20Jane-%20persona%20.docx)
-3. [Persona 2](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Personas/Stevie%20Ray%20Vaughan-%20Persona.docx)
-4. [Persona 3](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Personas/Tracey%20-%20Persona.docx)
-5. [Resource Requirements](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%202/Resources.docx)
-6. [Gantt Chart](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%202/Agile%20Gantt%20chart.xlsx)
-7. [Risk Register](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/risk_register.docx)
-8. [Risk Matrix](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/risk_matrix.docx)
+1. [Stakeholder Register](https://github.com/zoeannp/jztc_group_project-new/Iteration 1/JZTC Design - Stakeholder Register.md)
+2. [Personas](https://github.com/zoeannp/jztc_group_project-new/Iteration 1/Personas)
+5. [Resource Requirements](https://github.com/zoeannp/jztc_group_project-new/Resources)
+6. [Gantt Chart](https://github.com/zoeannp/jztc_group_project-new/Iteration 2/gantt_chart.png)
+7. [Risk Register](https://github.com/zoeannp/jztc_group_project-new/Iteration 3/risk_register.md)
+8. [Risk Matrix](https://github.com/zoeannp/jztc_group_project-new/Iteration 3/risk_matrix.pdf)
 
 ## Group Meeting Reports
-* [Iteration 1](https://github.com/zoeannp/jztc_group_project/tree/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Group%20Meeting%20Report)
-* [Iteration 2](https://github.com/zoeannp/jztc_group_project/tree/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%202/Group%20Meeting%20Report%20Iteration%202)
-* [Iteration 3](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/Group%20Meeting%20Report%201%20for%20Iteration%203.docx)
+- [Iteration 1](https://github.com/zoeannp/jztc_group_project-new/Iteration 1/Group Meeting Report.md)
+- [Iteration 2](https://github.com/zoeannp/jztc_group_project/jztc_group_project-new/Iteration 2/Group Meeting Report.md)
+- [Iteration 3](https://github.com/zoeannp/jztc_group_project/jztc_group_project-new/Iteration 3/Group Meeting Report.md)
 
 ## Group Progress Reports
-* [Iteration 1](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%201/Progress%20Report%20-%20Iteration%201.docx)
-* [Iteration 2](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%202/Progress%20Report%20-%20Iteration%202.docx)
-* [Iteration 3](https://github.com/zoeannp/jztc_group_project/blob/d30a734ba37a7a65555b1cff100fac3a67498bd8/Iteration%203/JZTC%20Progress%20Report%20-%20Iteration%203.docx)
+* [Iteration 1](https://github.com/zoeannp/jztc_group_project/jztc_group_project-new/Iteration 1/README.md)
+* [Iteration 2](https://github.com/zoeannp/jztc_group_project/jztc_group_project-new/Iteration 2/README.md)
+* [Iteration 3](https://github.com/zoeannp/jztc_group_project/jztc_group_project-new/Iteration 3/README.md)
 
 
 
