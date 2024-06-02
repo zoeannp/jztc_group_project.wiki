@@ -1,6 +1,8 @@
 | **EIT:** | Tairawhiti | **Name of Group:** | JZTC |
 |--------------|--------------------|--------------------|------|
-| **Group Lead:** | Joenella Hiko |Cool |
-| **Dev:**  | Tainui Weti   |Cool   | Cool |
-| **Dev:**  | Zoe Proudfoot |Cool   | Cool |
-| **Dev:**  | Cairo Bullen  | Cool  |Cool  |
+| **Role:** | Name| **Description:** | Employee testimonials|
+|--------------|--------------------|--------------------|------|
+| **Group Lead:** | Joenella Hiko |Cool | “At JZTC, I'm continually impressed by the team's passion, professionalism, and unwavering commitment to excellence."”|
+| **Dev:**  | Tainui Weti   |Cool   |“jojo very good, hard worker.” |
+| **Dev:**  | Zoe Proudfoot |Cool   |“jojo very good, hard worker.”|
+| **Dev:**  | Cairo Bullen  | Cool  |“jojo very good, hard worker.”|
