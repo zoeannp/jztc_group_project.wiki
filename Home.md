@@ -2,11 +2,11 @@
 
 |||| $${\color{lightblue}EIT: Tairawhiti - JZTC \space Blue}$$ |
 |--------------|--------------------|--------------------|------|
-| **Role:** | Name| **Description:** | Employee testimonials|
-| **Project Manager:** | Joenella Hiko |Cool | “At JZTC, I'm continually impressed by the team's passion, professionalism, and unwavering commitment to excellence."”|
-| **UX Researcher:**  | Tainui Weti   |Cool   |"At JZTC, teamwork thrives, driving innovation and success with every project."|
-| **Application Developer:**  | Zoe Proudfoot |Cool   |"The team at JZTC exemplifies professionalism, collaboration, and excellence, making every day a rewarding journey."|
-| **UI Designer:**  | Cairo Bullen  | Cool  |"At JZTC, our team's blend of coffee-fueled creativity and quirky camaraderie makes every workday feel like a sitcom episode in the making!"|
+| $${\color{lightblue}**Role:** \space Blue}$$ |  $${\color{lightblue}**Name:** \space Blue}$$|  $${\color{lightblue}**Employee testimonials:** \space Blue}$$| 
+| **Project Manager:** | Joenella Hiko | “At JZTC, I'm continually impressed by the team's passion, professionalism, and unwavering commitment to excellence."|
+| **UX Researcher:**  | Tainui Weti   |"At JZTC, teamwork thrives, driving innovation and success with every project."|
+| **Application Developer:**  | Zoe Proudfoot |"The team at JZTC exemplifies professionalism, collaboration, and excellence, making every day a rewarding journey."|
+| **UI Designer:**  | Cairo Bullen  |"At JZTC, our team's blend of coffee-fueled creativity and quirky camaraderie makes every workday feel like a sitcom episode in the making!"|
 
 
 # Table of Contents
