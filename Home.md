@@ -16,7 +16,7 @@
 7. [Risk Register](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%203/risk_register.md)
 8. [Risk Matrix](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%203/risk_matrix.pdf)
 
-## $${\color{blue}Group \space Meeting \space Reports}$$
+## $$(1){\color{lightblue}Group \space Meeting \space Reports}$$
 
 - [Iteration 1](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/Group%20Meeting%20Report.md)
 - [Iteration 2](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%202/Group%20Meeting%20Report.md)
