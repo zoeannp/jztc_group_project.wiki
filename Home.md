@@ -1,4 +1,4 @@
-# $${\color{red}Welcome \space \color{lightblue}To \space \color{orange}JZTC Group Project}$$
+# $${\color{red}Welcome \space \color{lightblue}To \space \color{orange}JZTC \space Group \space Project}$$
 
 |||| $${\color{lightblue}EIT: Tairawhiti - JZTC \space Blue}$$ |
 |--------------|--------------------|--------------------|------|
