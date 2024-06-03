@@ -22,7 +22,7 @@
 - [Iteration 2](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%202/Group%20Meeting%20Report.md)
 - [Iteration 3](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%203/Group%20Meeting%20Report.md)
 
-## Group progress reports}$$
+## Group progress reports
 
 * [Iteration 1](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/README.md)
 * [Iteration 2](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%202/README.md)
