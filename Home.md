@@ -8,7 +8,7 @@
 | **Application Developer:**  | Zoe Proudfoot |"The team at JZTC exemplifies professionalism, collaboration, and excellence, making every day a rewarding journey."|
 | **UI Designer:**  | Cairo Bullen  |"At JZTC, our team's blend of coffee-fueled creativity and quirky camaraderie makes every workday feel like a sitcom episode in the making!"|
 
-## $${\color{lightblue}Table \space of \space contents}$$
+## <h2 style="text-align:left; color:lightblue;">Table of Contents</h2>
 1. [Stakeholder Register](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/JZTC%20Design%20-%20Stakeholder%20Register.md)
 2. [Personas](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/Personas)
 5. [Resource Requirements](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Resources)
