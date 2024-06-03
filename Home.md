@@ -1,6 +1,6 @@
 # $${\color{red}Welcome \space \color{lightblue}To \space \color{orange}JZTC \space Group \space Project}$$
 
-|||| $${\color{lightblue}EIT: Tairawhiti - JZTC \space Blue}$$ |
+||| $${\color{lightblue}EIT: Tairawhiti - JZTC \space Blue}$$ |
 |--------------|--------------------|--------------------|------|
 | $${\color{lightblue}**Role:** \space Blue}$$ |  $${\color{lightblue}**Name:** \space Blue}$$|  $${\color{lightblue}**Employee testimonials:** \space Blue}$$| 
 | **Project Manager:** | Joenella Hiko | “At JZTC, I'm continually impressed by the team's passion, professionalism, and unwavering commitment to excellence."|
