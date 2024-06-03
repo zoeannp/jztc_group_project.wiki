@@ -9,7 +9,7 @@
 | **UI Designer:**  | Cairo Bullen  |"At JZTC, our team's blend of coffee-fueled creativity and quirky camaraderie makes every workday feel like a sitcom episode in the making!"|
 
 ## Table of Contents
-1. [Stakeholder Register](https://zoeannp.github.io/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/JZTC%20Design%20-%20Stakeholder%20Register.md)
+1. [Stakeholder Register]((https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/JZTC%20Design%20-%20Stakeholder%20Register.md)
 2. [Personas](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%201/Personas)
 5. [Resource Requirements](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Resources)
 6. [Gantt Chart](https://github.com/zoeannp/jztc_group_project/blob/main/jztc_group_project-new/Iteration%202/gantt_chart.png)
